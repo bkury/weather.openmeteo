@@ -412,17 +412,17 @@ def getprop(data, map, idx, count):
 		a = scalemax/4
 		s = (scalemax-scalemin)/4
 
-		addprop(f'{property}.xaxis0', round(scalemax,r))
-		addprop(f'{property}.xaxis1', round(scalemax-a,r))
-		addprop(f'{property}.xaxis2', round(scalemax-a*2,r))
-		addprop(f'{property}.xaxis3', round(scalemax-a*3,r))
-		addprop(f'{property}.xaxis4', round(scalemax-a*4,r))
+		addprop(f'{property}.yaxis0', round(scalemax,r))
+		addprop(f'{property}.yaxis1', round(scalemax-a,r))
+		addprop(f'{property}.yaxis2', round(scalemax-a*2,r))
+		addprop(f'{property}.yaxis3', round(scalemax-a*3,r))
+		addprop(f'{property}.yaxis4', round(scalemax-a*4,r))
 
-		addprop(f'{property}.scalexaxis0', round(scalemax,r))
-		addprop(f'{property}.scalexaxis1', round(scalemax-s,r))
-		addprop(f'{property}.scalexaxis2', round(scalemax-s*2,r))
-		addprop(f'{property}.scalexaxis3', round(scalemax-s*3,r))
-		addprop(f'{property}.scalexaxis4', round(scalemax-s*4,r))
+		addprop(f'{property}.scaleyaxis0', round(scalemax,r))
+		addprop(f'{property}.scaleyaxis1', round(scalemax-s,r))
+		addprop(f'{property}.scaleyaxis2', round(scalemax-s*2,r))
+		addprop(f'{property}.scaleyaxis3', round(scalemax-s*3,r))
+		addprop(f'{property}.scaleyaxis4', round(scalemax-s*4,r))
 
 		# Graph
 		for idx in range(0,24):
