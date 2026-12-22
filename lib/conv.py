@@ -86,36 +86,33 @@ def temp(value=False, kodi=False):
 
 # Speed
 def beaufort(value):
-	value = int(value)
 
 	if (value < 1.0):
-		v = '0'
+		v = 0
 	elif (value >= 1.0) and (value < 5.6):
-		v = '1'
+		v = 1
 	elif (value >= 5.6) and (value < 12.0):
-		v = '2'
+		v = 2
 	elif (value >= 12.0) and (value < 20.0):
-		v = '3'
+		v = 3
 	elif (value >= 20.0) and (value < 29.0):
-		v = '4'
+		v = 4
 	elif (value >= 29.0) and (value < 39.0):
-		v = '5'
+		v = 5
 	elif (value >= 39.0) and (value < 50.0):
-		v = '6'
+		v = 6
 	elif (value >= 50.0) and (value < 62.0):
-		v = '7'
+		v = 7
 	elif (value >= 62.0) and (value < 75.0):
-		v = '8'
+		v = 8
 	elif (value >= 75.0) and (value < 89.0):
-		v = '9'
+		v = 9
 	elif (value >= 89.0) and (value < 103.0):
-		v = '10'
+		v = 10
 	elif (value >= 103.0) and (value < 118.0):
-		v = '11'
+		v = 11
 	elif (value >= 118.0):
-		v = '12'
-	else:
-		v = ''
+		v = 12
 
 	return v
 
