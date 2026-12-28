@@ -82,7 +82,7 @@ def settings(changed=False):
 	file = Path(config.addon_data + 'settings.xml')
 
 	try:
-		with open(file, 'r') as f:
+		with open(file, 'r', encoding='utf8') as f:
 			data = f.read()
 
 		root = ET.fromstring(data)
